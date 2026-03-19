@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mitarbeitende & Regeln – LYRA Demo</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="topbar"><div class="topbar-inner"><div class="brand"><img src="LYRA-Icon.svg" alt="LYRA Icon"><div><div class="eyebrow" style="margin-bottom:2px; letter-spacing:.14em;">LYORA-Solutions</div><div class="title" style="font-size:15px; font-weight:600; color:#7b7b7b;">Der Mensch im Zentrum</div></div></div><div class="step-pill">Schritt 6 von 10</div></div></div>
+<div class="wrap"><div class="layout"><aside class="sidebar"><h3>Tour</h3><p>Die Demo führt in einer klaren Reihenfolge durch die wichtigsten Funktionen der Vollversion.</p><div class="tour-list"><div class="tour-item "><div class="tour-index">1</div><div><strong>Start</strong><span>Landingpage</span></div></div><div class="tour-item "><div class="tour-index">2</div><div><strong>Regionaladmin</strong><span>Konfiguration</span></div></div><div class="tour-item "><div class="tour-index">3</div><div><strong>Standorte</strong><span>Regionen & Leitungen</span></div></div><div class="tour-item "><div class="tour-index">4</div><div><strong>Bedarf</strong><span>Wochenregeln & Zusatzbedarf</span></div></div><div class="tour-item "><div class="tour-index">5</div><div><strong>Kleinteams</strong><span>Teams & Mitarbeitende</span></div></div><div class="tour-item active"><div class="tour-index">6</div><div><strong>Mitarbeitende</strong><span>Anlage & Regeln</span></div></div><div class="tour-item "><div class="tour-index">7</div><div><strong>Wochenplan</strong><span>Operative Planung</span></div></div><div class="tour-item "><div class="tour-index">8</div><div><strong>Monatsplan</strong><span>Urlaub & Krankenstand</span></div></div><div class="tour-item "><div class="tour-index">9</div><div><strong>Diensttausch</strong><span>Benachrichtigungen</span></div></div><div class="tour-item "><div class="tour-index">10</div><div><strong>Abschluss</strong><span>Gesamtnutzen</span></div></div></div></aside><main class="card"><div class="eyebrow">MITARBEITENDE</div><h1>Mitarbeitende & Regeln</h1><div class="subtitle">Für jede Mitarbeiterin und jeden Mitarbeiter können Wochensollstunden, Qualifikation, Region, Hauptstandort, Sonderregeln und Wunschregeln hinterlegt werden. So entsteht eine realistische Grundlage für die Planung.</div>
+
+<div class="grid-2">
+  <div class="info-box"><h3>Mitarbeitende anlegen</h3><p>Für jede Person werden Wochensollstunden, Qualifikation, Hauptregion, Hauptstandort und persönliche Regeln erfasst. Dadurch passt die Planung später besser zum Alltag der Einrichtung.</p></div>
+  <div class="info-box"><h3>Wunschregeln alltagstauglich erfassen</h3><p>Wunsch-Arbeitstage und Wunsch-Freitage können für mehrere Wochentage hinterlegt werden. Die Leitung entscheidet, ob diese Regeln als Hinweis oder verbindlich gelten.</p></div>
+</div>
+
+<div class="section"><h2>Beispiel: Mitarbeiterprofil</h2>
+<table class="table">
+  <thead><tr><th>Feld</th><th>Beispiel</th><th>Bedeutung</th></tr></thead>
+  <tbody>
+    <tr><td>Name</td><td>Enna Silber</td><td>Stammdaten der Mitarbeiterin</td></tr>
+    <tr><td>Wochensoll</td><td>28 h</td><td>Basis für faire Verteilung und Stundenkontrolle</td></tr>
+    <tr><td>Qualifikation</td><td>PFA + UBV</td><td>relevant für Mindestqualifikationen im Bedarf</td></tr>
+    <tr><td>Region / Hauptstandort</td><td>Nordtal · Haus Morgenau</td><td>wird bei Vorschlägen und Standardzuordnung bevorzugt berücksichtigt</td></tr>
+    <tr><td>Sonderregel</td><td>keine Nachtdienste</td><td>berücksichtigt bei der Planerstellung</td></tr>
+    <tr><td>Wunschregel</td><td>Mo + Do bevorzugt arbeiten · Mi frei</td><td>kann als Hinweis oder verbindlich geführt werden</td></tr>
+  </tbody>
+</table></div>
+
+<div class="section"><h2>Erfassung & Regeln</h2><div class="grid-2">
+  <div class="control-row"><div><strong>Wochensollstunden</strong><span>Wie viele Stunden sollen pro Woche geplant werden?</span></div><input class="select" type="number" value="28" min="0" step="1"></div>
+  <div class="control-row"><div><strong>Qualifikation</strong><span>Welche fachlichen Kompetenzen bringt die Person mit?</span></div><select class="select"><option>UBV</option><option>PA</option><option selected>PFA</option><option>dipl. Pfleger</option></select></div>
+  <div class="control-row"><div><strong>Region</strong><span>Zu welcher Region gehört die Person hauptsächlich?</span></div><select class="select"><option selected>Nordtal</option><option>Silberhain</option><option>Sonnmark</option><option>Falkental</option></select></div>
+  <div class="control-row"><div><strong>Hauptstandort</strong><span>Wo wird die Person standardmäßig eingeplant?</span></div><select class="select"><option selected>Haus Morgenau</option><option>Auenblick</option><option>Uferlicht</option><option>Wiesengrund</option></select></div>
+  <div class="control-row"><div><strong>Sonderregel</strong><span>Zusätzliche Einschränkung oder Priorität</span></div><select class="select"><option>keine Nachtdienste</option><option>nur Tagesstruktur</option><option>Wochenende nur fallweise</option></select></div>
+  <div class="control-row"><div><strong>Regelstatus</strong><span>Sollen Wunschregeln als Hinweis oder verbindlich gelten?</span></div><select class="select"><option>als Hinweis</option><option>verbindlich</option></select></div>
+</div></div>
+
+<div class="section"><h2>Wunsch-Arbeitstage</h2>
+  <div class="day-select">
+    <div class="day-chip active">Montag</div><div class="day-chip">Dienstag</div><div class="day-chip active">Donnerstag</div><div class="day-chip">Freitag</div><div class="day-chip">Samstag</div><div class="day-chip">Sonntag</div>
+  </div>
+</div>
+
+<div class="section"><h2>Wunsch-Freitage</h2>
+  <div class="day-select">
+    <div class="day-chip">Montag</div><div class="day-chip">Dienstag</div><div class="day-chip active">Mittwoch</div><div class="day-chip">Donnerstag</div><div class="day-chip">Freitag</div><div class="day-chip">Samstag</div><div class="day-chip">Sonntag</div>
+  </div>
+</div>
+
+<div class="section"><h2>Was die Planung daraus ableitet</h2><div class="grid-3">
+  <div class="mini-card"><h3>Sollstunden</h3><p>Die Person wird innerhalb ihrer Wochenstunden priorisiert eingeplant und bei Überschreitung früher sichtbar.</p></div>
+  <div class="mini-card"><h3>Region & Hauptstandort</h3><p>Passende Einsätze am Hauptstandort werden bevorzugt vorgeschlagen, regionale Vertretung bleibt dennoch möglich.</p></div>
+  <div class="mini-card"><h3>Wunschregeln</h3><p>Mehrere bevorzugte Arbeitstage und freie Tage können als wiederkehrende Regel in die Planung einfließen.</p></div>
+</div></div>
+
+<div class="footer-nav"><div class="hint">Wunsch-Arbeitstage und Wunsch-Freitage können für mehrere Wochentage als wiederkehrende Regel angelegt werden.</div><div style="display:flex;gap:12px"><a class="btn btn-secondary" href="step4.html">Zurück</a><a class="btn btn-primary" href="step6.html">Weiter</a></div></div></main></div></div>
+</body></html>
